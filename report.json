@@ -1,0 +1,68 @@
+{
+  "title": "三种图形的校准样片",
+  "duration": 6,
+  "sample_fps": 12,
+  "has_audio": false,
+  "source": "assets/sample.mp4",
+  "source_sha256": "8f7c53b4e1fc71a8991de9cd38be2738c6071d7665ae0d637ef9c519fa19845d",
+  "provenance": "协作副本专用的程序绘制样片。",
+  "shots": [
+    {
+      "id": 1,
+      "title": "圆形",
+      "start": 0,
+      "end": 2,
+      "visible": "画面中央显示圆形。",
+      "interpretation": "通过形状变化检查时间轴。",
+      "frames": [
+        {
+          "at": 0.5,
+          "file": "assets/shot-1-0.5.jpg"
+        },
+        {
+          "at": 1.5,
+          "file": "assets/shot-1-1.5.jpg"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "方形",
+      "start": 2,
+      "end": 4,
+      "visible": "画面中央显示方形。",
+      "interpretation": "通过形状变化检查时间轴。",
+      "frames": [
+        {
+          "at": 2.5,
+          "file": "assets/shot-2-2.5.jpg"
+        },
+        {
+          "at": 3.5,
+          "file": "assets/shot-2-3.5.jpg"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "三角形",
+      "start": 4,
+      "end": 6,
+      "visible": "画面中央显示三角形。",
+      "interpretation": "通过形状变化检查时间轴。",
+      "frames": [
+        {
+          "at": 4.5,
+          "file": "assets/shot-3-4.5.jpg"
+        },
+        {
+          "at": 5.5,
+          "file": "assets/shot-3-5.5.jpg"
+        }
+      ]
+    }
+  ],
+  "editing": "每两秒切换一次图形。",
+  "audio": "该样片没有音轨。",
+  "proposed_experiment": "对照时间码检查几何图形。"
+}
